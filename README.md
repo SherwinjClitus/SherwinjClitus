@@ -1,141 +1,295 @@
-<!-- HEADER -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SHERWIN%20J%20CLITUS&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20DEVELOPER&descAlignY=55&descSize=18" width="100%" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Applications;Full-Stack+Development+Enthusiast;Learning+%7C+Building+%7C+Improving" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hey! I'm **Sherwin J Clitus**, a developer passionate about software development and building meaningful web applications.
-
-- 💻 Focused on Full-Stack Web Development.
-- ⚡ Working with the MERN stack.
-- 🌱 Constantly exploring new technologies.
-- 🧩 Interested in problem-solving and application development.
-- 📍 Chennai, India.
-
----
-
-## ⚙️ Tech Stack & Tools
+<!-- ===================================================== -->
+<!--                    CINEMATIC HEADER                   -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,nodejs,express,mongodb,mysql,java,python,git,github,vscode&perline=5&theme=dark" />
+<img width="100%" height="220"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:05070A,35:101923,70:263746,100:080B10&height=220&section=header&text=SHERWIN%20J%20CLITUS&fontSize=44&fontColor=D5D4CE&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=16&descColor=9B343A&descAlignY=60&animation=fadeIn" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3500&pause=1200&color=AEBAC5&center=true&vCenter=true&width=650&lines=Building+with+purpose.;Understanding+before+creating.;Turning+problems+into+solutions.;Observe.+Understand.+Build.+Repeat." />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=8B292E&height=2&section=header" width="65%"/>
 
 </div>
 
----
+<br/>
 
-## 🚀 Featured Projects
+<!-- ===================================================== -->
+<!--                         ABOUT                         -->
+<!-- ===================================================== -->
 
-<table>
+<div align="center">
+
+<h2>01 / THE DEVELOPER</h2>
+
+</div>
+
+<p align="center">
+I'm <b>Sherwin J Clitus</b>, a developer interested in building meaningful
+applications and solving real-world problems.
+</p>
+
+<p align="center">
+I enjoy exploring technologies, developing full-stack applications,
+understanding how things work, and improving through hands-on experience.
+</p>
+
+<p align="center">
+I believe in preparation, persistence and continuous improvement.
+<br/>
+Every challenge is an opportunity to become better.
+</p>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=344454&height=1&section=header" width="85%"/>
+
+<h3>OBSERVE &nbsp; / &nbsp; UNDERSTAND &nbsp; / &nbsp; BUILD &nbsp; / &nbsp; REPEAT</h3>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=344454&height=1&section=header" width="85%"/>
+
+</div>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                     TECHNOLOGIES                      -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+<h2>02 / TECHNOLOGY ARSENAL</h2>
+
+<p>Tools I use to turn ideas into working applications.</p>
+
+<br/>
+
+<h3>FRONTEND</h3>
+
+<img src="https://cdn.simpleicons.org/html5/D5D4CE" width="48" height="48" alt="HTML5"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/css/ D5D4CE" width="48" height="48" alt="CSS3"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/javascript/D5D4CE" width="48" height="48" alt="JavaScript"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/react/D5D4CE" width="48" height="48" alt="React"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/tailwindcss/D5D4CE" width="48" height="48" alt="Tailwind CSS"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/vite/D5D4CE" width="48" height="48" alt="Vite"/>
+
+<br/><br/>
+
+<h3>BACKEND & DATABASE</h3>
+
+<img src="https://cdn.simpleicons.org/nodedotjs/D5D4CE" width="48" height="48" alt="Node.js"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/express/D5D4CE" width="48" height="48" alt="Express"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mongodb/D5D4CE" width="48" height="48" alt="MongoDB"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mysql/D5D4CE" width="48" height="48" alt="MySQL"/>
+
+<br/><br/>
+
+<h3>PROGRAMMING LANGUAGES</h3>
+
+<img src="https://cdn.simpleicons.org/java/D5D4CE" width="48" height="48" alt="Java"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/python/D5D4CE" width="48" height="48" alt="Python"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/cplusplus/D5D4CE" width="48" height="48" alt="C++"/>
+
+<br/><br/>
+
+<h3>TOOLS</h3>
+
+<img src="https://cdn.simpleicons.org/git/D5D4CE" width="48" height="48" alt="Git"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/github/D5D4CE" width="48" height="48" alt="GitHub"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/visualstudiocode/D5D4CE" width="48" height="48" alt="VS Code"/>
+
+</div>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                       PROJECTS                        -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+<h2>03 / SELECTED WORK</h2>
+
+<p>A few things I've been building.</p>
+
+</div>
+
+<table width="100%">
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏫 Smart School Connect
+<h3>01. MailFlow</h3>
 
-AI-powered school communication platform.
+<p>
+A bulk email campaign management application with contact management
+and email campaign workflows.
+</p>
 
-**Tech:** JavaScript
+<p>
+<sub>REACT / NODE.JS / EXPRESS / MONGODB / BREVO</sub>
+</p>
 
-<a href="https://github.com/SherwinjClitus/Smart-School-Connect">View Repository →</a>
+<a href="https://github.com/SherwinjClitus/MailFlow">
+VIEW REPOSITORY →
+</a>
 
 </td>
-<td width="50%">
 
-### 📧 MailFlow
+<td width="50%" valign="top">
 
-Full-stack email marketing and campaign management platform.
+<h3>02. Smart School Connect</h3>
 
-**Tech:** MERN Stack
+<p>
+A school-focused application project built around a digital school
+management experience.
+</p>
 
-<a href="https://github.com/SherwinjClitus/MailFlow">View Repository →</a>
+<p>
+<sub>JAVASCRIPT / REACT / MUI</sub>
+</p>
+
+<a href="https://github.com/SherwinjClitus/Smart-School-Connect">
+VIEW REPOSITORY →
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📖 Kadhai Neram
+<h3>03. Kadhai Neram</h3>
 
-Comic-themed application built with React, Vite and Node.js/Express.
+<p>
+A website focused on Tamil comics and storytelling.
+</p>
 
-**Tech:** React · Node.js
+<p>
+<sub>WEB DEVELOPMENT</sub>
+</p>
 
-<a href="https://github.com/SherwinjClitus/Kadhai-Neram">View Repository →</a>
-
-</td>
-<td width="50%">
-
-### 🌦️ Weather App
-
-Responsive weather application powered by OpenWeatherMap API.
-
-**Tech:** React · API
-
-<a href="https://github.com/SherwinjClitus/theweatherapp">View Repository →</a>
+<a href="https://github.com/SherwinjClitus/Kadhai-Neram">
+VIEW REPOSITORY →
+</a>
 
 </td>
-</tr>
 
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🗄️ MySQL Practice
+<h3>04. Weather App</h3>
 
-Daily SQL and database problem-solving practice.
+<p>
+A React-based weather application using an external API.
+</p>
 
-**Tech:** MySQL
+<p>
+<sub>REACT / JAVASCRIPT / API</sub>
+</p>
 
-<a href="https://github.com/SherwinjClitus/MySQL-Practice">View Repository →</a>
-
-</td>
-<td width="50%">
-
-### ✍️ Blog Portfolio
-
-Personal blogging and portfolio project.
-
-**Tech:** JavaScript
-
-<a href="https://github.com/SherwinjClitus/Blog-Portfolio">View Repository →</a>
+<a href="https://github.com/SherwinjClitus/theweatherapp">
+VIEW REPOSITORY →
+</a>
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## 🌐 Connect With Me
+<!-- ===================================================== -->
+<!--                     CURRENT FOCUS                     -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sherwin-j-c-053578341/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=344454&height=1&section=header" width="85%"/>
 
-<a href="https://leetcode.com/u/sherwinj/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
+<h2>04 / CURRENT DIRECTION</h2>
 
-<a href="https://github.com/SherwinjClitus">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<p>
+Strengthening development fundamentals.
+<br/>
+Building full-stack applications.
+<br/>
+Improving problem-solving skills.
+<br/>
+Exploring new technologies.
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=344454&height=1&section=header" width="85%"/>
 
 </div>
 
----
+<br/>
+
+<!-- ===================================================== -->
+<!--                        CONNECT                        -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-### 💡 "Code. Create. Learn. Repeat."
+<h2>05 / ESTABLISH CONNECTION</h2>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+<br/>
+
+<a href="https://www.linkedin.com/in/sherwin-j-c-053578341/">
+<img src="https://cdn.simpleicons.org/linkedin/D5D4CE" width="42" height="42" alt="LinkedIn"/>
+</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+<a href="https://leetcode.com/u/sherwinj/">
+<img src="https://cdn.simpleicons.org/leetcode/D5D4CE" width="42" height="42" alt="LeetCode"/>
+</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+<a href="https://github.com/SherwinjClitus">
+<img src="https://cdn.simpleicons.org/github/D5D4CE" width="42" height="42" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<p>
+<sub>CHENNAI, INDIA</sub>
+</p>
+
+</div>
+
+<!-- ===================================================== -->
+<!--                         FOOTER                        -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+<img width="100%"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:080B10,40:263746,100:05070A&height=120&section=footer"/>
+
+<p>
+<i>Discipline over motivation. Progress over perfection.</i>
+</p>
+
+<p>
+<sub>THE WORK SPEAKS.</sub>
+</p>
 
 </div>
